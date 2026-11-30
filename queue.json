@@ -465,7 +465,9 @@
       "image": "images/file-formats-decision-tree.png",
       "image_source": "0. LinkedIn/Images/file format decision - two formats per pipeline.png",
       "label": "File formats: two formats per pipeline (decision tree)",
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-11-30T09:01:07+00:00",
+      "post_id": "urn:li:share:7533092744173518848"
     },
     {
       "when": "2026-12-02T09:00",
