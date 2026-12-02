@@ -475,7 +475,9 @@
       "image": "images/dbt-incremental-quiet-failures.png",
       "image_source": "0. LinkedIn/Images/dbt incremental - four quiet failures.png",
       "label": "dbt incremental models: four quiet failures",
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-12-02T09:01:00+00:00",
+      "post_id": "urn:li:share:7533817488627658752"
     },
     {
       "when": "2026-12-04T09:00",
