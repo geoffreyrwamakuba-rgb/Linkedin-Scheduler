@@ -495,7 +495,9 @@
       "image": "images/read-replica-analytics.png",
       "image_source": "0. LinkedIn/Images/read replica - three warning signs.png",
       "label": "Analytics on a Postgres read replica",
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-12-07T09:01:01+00:00",
+      "post_id": "urn:li:share:7535629432250888192"
     },
     {
       "when": "2026-12-09T09:00",
