@@ -505,7 +505,9 @@
       "image": "images/small-files-problem.png",
       "image_source": "0. LinkedIn/Images/small files - same 10 GB two ways.png",
       "label": "The small files problem",
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-12-09T09:01:06+00:00",
+      "post_id": "urn:li:share:7536354228991119361"
     },
     {
       "when": "2026-12-11T09:00",
