@@ -525,7 +525,9 @@
       "image": "images/delta-time-travel.png",
       "image_source": "0. LinkedIn/Images/delta time travel - restore a version.png",
       "label": "Delta Lake time travel: undo a bad write",
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-12-14T09:00:59+00:00",
+      "post_id": "urn:li:share:7538166139374202880"
     },
     {
       "when": "2026-12-16T09:00",
