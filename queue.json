@@ -545,7 +545,9 @@
       "image": "images/dbt-to-databricks-names.png",
       "image_source": "0. LinkedIn/Images/dbt to Databricks - same ideas new names.png",
       "label": "dbt concepts renamed in Databricks",
-      "status": "pending"
+      "status": "posted",
+      "posted_at": "2026-12-18T09:01:02+00:00",
+      "post_id": "urn:li:share:7539615704992571393"
     }
   ]
 }
